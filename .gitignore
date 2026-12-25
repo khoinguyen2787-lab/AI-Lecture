@@ -1,0 +1,31 @@
+# Artifacts, rendered media, and local temp outputs
+artifacts/
+out/
+build*/
+_tmp*/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Python & Node environments
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+node_modules/
+
+# Model weights & personal voice recordings (NEVER commit!)
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+voices/*
+!voices/README.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
